@@ -1,0 +1,19 @@
+.sidebar-dark-blue {
+    background-color: #1c3d5a;
+}
+
+.sidebar-dark-blue .nav-sidebar > .nav-item > .nav-link.active, 
+.sidebar-dark-blue .nav-sidebar > .nav-item > .nav-link:hover {
+    background-color: #5d9cec;
+    color: #fff;
+}
+
+.sidebar-dark-blue {
+    background-color: #1c3d5a;
+}
+
+.sidebar-dark-blue .nav-sidebar > .nav-item > .nav-link.active, 
+.sidebar-dark-blue .nav-sidebar > .nav-item > .nav-link:hover {
+    background-color: #5d9cec;
+    color: #fff;
+}
